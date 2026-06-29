@@ -1,0 +1,33 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "virtualNetworks_VN1_name": {
+            "value": null
+        },
+        "virtualMachines_wb_vn_name": {
+            "value": null
+        },
+        "dnszones_companylab_com_name": {
+            "value": null
+        },
+        "networkInterfaces_wb_vn414_name": {
+            "value": null
+        },
+        "loadBalancers_Internal_load_name": {
+            "value": null
+        },
+        "networkInterfaces_vm_app1871_name": {
+            "value": null
+        },
+        "publicIPAddresses_Pip_GetWay_name": {
+            "value": null
+        },
+        "applicationGateways_AppGW_Lab_name": {
+            "value": null
+        },
+        "ApplicationGatewayWebApplicationFirewallPolicies_policy_one_name": {
+            "value": null
+        }
+    }
+}
