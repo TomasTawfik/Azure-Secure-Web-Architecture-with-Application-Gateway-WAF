@@ -146,15 +146,9 @@ Response to Client
 
 ---
 
-# 📸 Screenshots
-
-(Add Azure Portal Screenshots Here)
-
----
-
 # 🎥 Demo Video
 
-Google Drive Link
+(https://drive.google.com/drive/folders/1B90mXYZEL3T4VIceQ750IcpUqlFCrpz0?usp=sharing)
 
 ---
 
